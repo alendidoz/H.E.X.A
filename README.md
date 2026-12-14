@@ -1,7 +1,7 @@
 # H.E.X.A. — AI-Powered Hexapod Assistant
 
 <p align="center">
-  <strong>Hyper Speed Multi Tasks Hexapod</strong>
+  <strong>Hexapod EXperimental Assistant</strong>
   <br>
   An autonomous, intelligent and versatile robotic assistant.
 </p>
